@@ -1,0 +1,8 @@
+{
+  "name": "Royal Park Spa — Luxury Wellness Sanctuary in Deira, Dubai",
+  "description": "Experience tranquil spa and wellness treatments at Royal Park Spa in Port Saeed, Deira, Dubai. Explore 16 relaxing treatments, private suites, and direct WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

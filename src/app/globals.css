@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-cream: #FAF7F2;
+  --color-espresso: #211713;
+  --color-burgundy: #8E285D;
+  --color-burgundy-hover: #731E4A;
+  --color-rose-mist: #C9A5B4;
+  --color-champagne: #D5B38A;
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  html,
+  body {
+    overflow-x: clip;
+    background-color: #FAF7F2;
+    color: #211713;
+    font-family: var(--font-sans);
+  }
+
+  html[lang='ar'] body {
+    font-family: Tahoma, Arial, sans-serif;
+  }
+
+  html[lang='ar'] h1,
+  html[lang='ar'] h2,
+  html[lang='ar'] h3,
+  html[lang='ar'] h4 {
+    font-family: Tahoma, Arial, sans-serif;
+  }
+
+  html[dir='rtl'] .text-left {
+    text-align: right;
+  }
+
+  html[dir='rtl'] .text-right {
+    text-align: left;
+  }
+
+  html[dir='rtl'] .pr-8 {
+    padding-right: 0;
+    padding-left: 2rem;
+  }
+
+  html[dir='rtl'] .nav-active-underline {
+    transform-origin: right;
+  }
+
+  html[dir='rtl'] .rtl-directional-icon {
+    transform: scaleX(-1);
+  }
+
+  html[dir='rtl'] .floating-contact-buttons {
+    right: auto;
+    left: 0.75rem;
+    align-items: flex-start;
+  }
+
+  html[dir='rtl'] .offer-close-button {
+    right: auto;
+    left: 0.75rem;
+  }
+
+  html[dir='rtl'] .gallery-zoom-button {
+    right: auto;
+    left: 0.75rem;
+  }
+
+  html[dir='rtl'] .gallery-previous-button {
+    right: 0.75rem;
+    left: auto;
+  }
+
+  html[dir='rtl'] .gallery-next-button {
+    right: auto;
+    left: 0.75rem;
+  }
+
+  html[dir='rtl'] .gallery-previous-button svg,
+  html[dir='rtl'] .gallery-next-button svg {
+    transform: rotate(180deg);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #8E285D;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
